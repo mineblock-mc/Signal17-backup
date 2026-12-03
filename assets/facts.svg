@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="108" viewBox="0 0 176 108">
+  <defs><pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M1 0v4" stroke="#344a70" stroke-width="1"/></pattern></defs>
+  <g stroke="#293c58" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-12 73 54)">
+      <path d="M30 18h77v72H30z" fill="#88aada"/><path d="M36 13h79v73H36z" fill="#fff8de"/>
+      <path d="M48 24h52m-52 6h52" fill="none" stroke-width="3"/><path d="M48 39h22v17H48Z" fill="#80a7d8"/>
+      <path d="m49 55 8-12 6 6 5-8M77 40h25m-25 7h18m-18 7h23m-52 10h54m-54 7h43" fill="none" stroke-width="1.8"/>
+    </g>
+    <g transform="rotate(-41 112 67)">
+      <rect x="106.5" y="66" width="12" height="35" rx="4" fill="#355899"/><path d="M109 73v22" stroke="#9dbbe9"/>
+      <circle cx="112.5" cy="44" r="25" fill="#e4be62"/><circle cx="112.5" cy="44" r="20" fill="#b6dae7"/>
+      <path d="M95 49q19 14 35-7-1 19-16 21-12 0-19-14Z" fill="url(#h)" stroke="none"/>
+      <path d="M100 39q4-9 14-9" stroke="#fffced" stroke-width="3.2" fill="none"/>
+    </g>
+    <path d="m137 19 5-8m2 17 9-3" fill="none"/>
+  </g>
+</svg>
